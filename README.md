@@ -250,15 +250,6 @@ PCA Variance Explained (2 components): 95.7%
 
 This project is licensed under the MIT License - see LICENSE file for details.
 
-## 👤 Author
-
-Your Name - [GitHub](https://github.com/yourusername)
-
-## 📞 Support
-
-For questions or issues:
-- Open an [Issue](https://github.com/yourusername/data-analysis-project/issues)
-- Email: your.email@example.com
 
 ## 🔗 Resources
 
